@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Windows Script Download Portal</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container {
+    background: #1d293b;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    width: 90%;
+    max-width: 480px;
+}
+h1 { color: #60a5fa; }
+p { color: #cbd5e1; line-height: 1.6; }
+.download {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 20px 0;
+}
+.download:hover { background: #1d4ed8; }
+.note { font-size: 13px; color: #94a3b8; }
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>Windows Script Portal</h1>
+    <p>Download the authorized Windows batch script below.</p>
+
+    <a class="download" href="files/YourScript.bat"
+       download="YourScript.bat">
+       Download BAT File
+    </a>
+
+    <p class="note">
+       After downloading, review the script and run it manually.
+       Administrator permission may be required.
+    </p>
+    <p class="note">Windows Script Distribution Portal</p>
+</div>
+</body>
+</html>
